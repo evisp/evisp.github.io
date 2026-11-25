@@ -2,10 +2,12 @@
 # Leave "end" empty for roles that continue today.
 cv_axis:
   start: 2005
-  end: 2027
+  end: 2027.6
   ticks: [2005, 2010, 2015, 2020, 2025]
 
 cv_lanes:
+  - id: leadership
+    name: University leadership
   - id: education
     name: Education
   - id: academia
@@ -14,6 +16,13 @@ cv_lanes:
     name: Industry and programs
 
 cv_roles:
+  - lane: leadership
+    label: Vice Rector
+    title: Vice Rector for Research, AI and Projects
+    place: University Metropolitan Tirana
+    start: 2026.83
+    end:
+
   - lane: education
     label: BSc
     title: BSc Computer Science

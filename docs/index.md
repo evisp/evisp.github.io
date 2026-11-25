@@ -19,6 +19,8 @@ I research how robots navigate on their own, teach and mentor the engineers who
 will build them, and lead programs that bring AI and robotics to more people.
 { .ev-lead }
 
+<p class="ev-cred"><span>Vice Rector for Research, AI and Projects</span><span>University Metropolitan Tirana</span><span>PhD in AI</span></p>
+
 [See my research](research/index.md){ .ev-btn .ev-btn--primary }
 [Teaching & Mentoring](teaching/index.md){ .ev-btn .ev-btn--ghost }
 { .ev-actions }
@@ -32,52 +34,55 @@ will build them, and lead programs that bring AI and robotics to more people.
 
 </div>
 
+<nav class="ev-audbar" aria-label="Where to start">
+<a class="ev-audbar__item ev-audbar__item--research" href="research/"><span class="ev-audbar__who">Researchers</span><span class="ev-audbar__what">Papers, open questions and collaboration</span></a>
+<a class="ev-audbar__item ev-audbar__item--learning" href="teaching/"><span class="ev-audbar__who">Students</span><span class="ev-audbar__what">Courses, office hours and thesis topics</span></a>
+<a class="ev-audbar__item ev-audbar__item--building" href="initiatives/"><span class="ev-audbar__who">Partners</span><span class="ev-audbar__what">Programs, RoboTech and contact</span></a>
+</nav>
+
+{% set hr = home.research or {} %}{% set hb = home.robotech or {} %}
 <section class="ev-section" markdown>
 
-## Where to start
+## Selected work
 
-<div class="ev-doors" markdown>
+<div class="ev-bento">
 
-<div class="ev-door" markdown>
-:lucide-chess-knight:{ .ev-door__piece }
-
-### Researchers and collaborators
-
-Motion planning and safe autonomy for robots.
-
-- [Research](research/index.md)
-- [Publications](research/publications.md)
-- [Collaborate](about/index.md#contact)
+<article class="ev-fig ev-fig--lead ev-fig--research" data-reveal>
+<div class="ev-fig__media">
+{% if hr.poster and hr.video %}<button type="button" class="ev-media__frame" data-video="{{ hr.video }}" aria-label="Play video: generating diverse trajectories">
+<img src="{{ hr.poster }}" alt="{{ hr.alt or 'Diverse trajectories found by roadmap search and sampling-based planning' }}" loading="lazy" width="1280" height="720">
+<span class="ev-media__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+</button>{% elif hr.poster %}<img src="{{ hr.poster }}" alt="{{ hr.alt or 'Diverse trajectories found by roadmap search' }}" loading="lazy" width="1280" height="720">{% else %}<svg class="ev-div__svg" viewBox="0 0 480 270" role="img" aria-labelledby="ev-div-title" preserveAspectRatio="xMidYMid meet"><title id="ev-div-title">Three different routes from the same start to the same goal, each found on one roadmap and each keeping clear of the obstacles and their safety margins</title><rect class="ev-div__zone" x="139" y="41" width="84" height="70" rx="14"/><rect class="ev-div__obstacle" x="150" y="52" width="62" height="48" rx="8"/><rect class="ev-div__zone" x="139" y="157" width="84" height="70" rx="14"/><rect class="ev-div__obstacle" x="150" y="168" width="62" height="48" rx="8"/><rect class="ev-div__zone" x="289" y="101" width="84" height="68" rx="14"/><rect class="ev-div__obstacle" x="300" y="112" width="62" height="46" rx="8"/><g class="ev-div__edges"><line x1="40.9" y1="63.8" x2="14.1" y2="50.6"/><line x1="45.6" y1="36.0" x2="14.1" y2="50.6"/><line x1="14.1" y1="50.6" x2="59.9" y2="102.0"/><line x1="70.0" y1="68.0" x2="14.1" y2="50.6"/><line x1="15.9" y1="115.4" x2="14.1" y2="50.6"/><line x1="79.2" y1="42.5" x2="14.1" y2="50.6"/><line x1="15.9" y1="115.4" x2="60.8" y2="167.5"/><line x1="15.9" y1="115.4" x2="59.9" y2="102.0"/><line x1="40.9" y1="63.8" x2="15.9" y2="115.4"/><line x1="36.0" y1="136.0" x2="15.9" y2="115.4"/><line x1="31.7" y1="175.7" x2="15.9" y2="115.4"/><line x1="25.5" y1="225.6" x2="89.5" y2="200.8"/><line x1="60.8" y1="167.5" x2="25.5" y2="225.6"/><line x1="31.7" y1="175.7" x2="25.5" y2="225.6"/><line x1="25.5" y1="225.6" x2="113.3" y2="244.5"/><line x1="25.5" y1="225.6" x2="73.2" y2="234.2"/><line x1="25.5" y1="225.6" x2="43.1" y2="252.4"/><line x1="95.7" y1="154.7" x2="31.7" y2="175.7"/><line x1="31.7" y1="175.7" x2="73.2" y2="234.2"/><line x1="31.7" y1="175.7" x2="43.1" y2="252.4"/><line x1="36.0" y1="136.0" x2="31.7" y2="175.7"/><line x1="31.7" y1="175.7" x2="60.8" y2="167.5"/><line x1="31.7" y1="175.7" x2="89.5" y2="200.8"/><line x1="36.0" y1="136.0" x2="59.9" y2="102.0"/><line x1="36.0" y1="136.0" x2="87.0" y2="118.4"/><line x1="36.0" y1="136.0" x2="60.8" y2="167.5"/><line x1="36.0" y1="136.0" x2="95.7" y2="154.7"/><line x1="70.0" y1="68.0" x2="40.9" y2="63.8"/><line x1="40.9" y1="63.8" x2="108.4" y2="53.3"/><line x1="79.2" y1="42.5" x2="40.9" y2="63.8"/><line x1="40.9" y1="63.8" x2="59.9" y2="102.0"/><line x1="45.6" y1="36.0" x2="40.9" y2="63.8"/><line x1="60.8" y1="167.5" x2="43.1" y2="252.4"/><line x1="73.2" y1="234.2" x2="43.1" y2="252.4"/><line x1="89.5" y1="200.8" x2="43.1" y2="252.4"/><line x1="113.3" y1="244.5" x2="43.1" y2="252.4"/><line x1="45.6" y1="36.0" x2="79.2" y2="42.5"/><line x1="45.6" y1="36.0" x2="59.9" y2="102.0"/><line x1="45.6" y1="36.0" x2="108.4" y2="53.3"/><line x1="45.6" y1="36.0" x2="70.0" y2="68.0"/><line x1="70.0" y1="68.0" x2="59.9" y2="102.0"/><line x1="59.9" y1="102.0" x2="87.0" y2="118.4"/><line x1="79.2" y1="42.5" x2="59.9" y2="102.0"/><line x1="59.9" y1="102.0" x2="128.0" y2="98.1"/><line x1="124.3" y1="153.0" x2="60.8" y2="167.5"/><line x1="60.8" y1="167.5" x2="87.0" y2="118.4"/><line x1="95.7" y1="154.7" x2="60.8" y2="167.5"/><line x1="60.8" y1="167.5" x2="73.2" y2="234.2"/><line x1="60.8" y1="167.5" x2="131.1" y2="181.6"/><line x1="60.8" y1="167.5" x2="89.5" y2="200.8"/><line x1="70.0" y1="68.0" x2="128.0" y2="98.1"/><line x1="70.0" y1="68.0" x2="79.2" y2="42.5"/><line x1="70.0" y1="68.0" x2="87.0" y2="118.4"/><line x1="70.0" y1="68.0" x2="108.4" y2="53.3"/><line x1="73.2" y1="234.2" x2="113.3" y2="244.5"/><line x1="89.5" y1="200.8" x2="73.2" y2="234.2"/><line x1="79.2" y1="42.5" x2="167.7" y2="26.7"/><line x1="79.2" y1="42.5" x2="108.4" y2="53.3"/><line x1="108.4" y1="53.3" x2="87.0" y2="118.4"/><line x1="131.1" y1="181.6" x2="87.0" y2="118.4"/><line x1="128.0" y1="98.1" x2="87.0" y2="118.4"/><line x1="124.3" y1="153.0" x2="87.0" y2="118.4"/><line x1="173.9" y1="124.9" x2="87.0" y2="118.4"/><line x1="95.7" y1="154.7" x2="87.0" y2="118.4"/><line x1="124.3" y1="153.0" x2="89.5" y2="200.8"/><line x1="95.7" y1="154.7" x2="89.5" y2="200.8"/><line x1="89.5" y1="200.8" x2="113.3" y2="244.5"/><line x1="89.5" y1="200.8" x2="131.1" y2="181.6"/><line x1="95.7" y1="154.7" x2="131.1" y2="181.6"/><line x1="95.7" y1="154.7" x2="173.9" y2="124.9"/><line x1="95.7" y1="154.7" x2="124.3" y2="153.0"/><line x1="95.7" y1="154.7" x2="180.9" y2="151.1"/><line x1="95.7" y1="154.7" x2="128.0" y2="98.1"/><line x1="108.4" y1="53.3" x2="128.0" y2="98.1"/><line x1="131.1" y1="181.6" x2="113.3" y2="244.5"/><line x1="195.4" y1="243.1" x2="113.3" y2="244.5"/><line x1="124.3" y1="153.0" x2="173.9" y2="124.9"/><line x1="124.3" y1="153.0" x2="180.9" y2="151.1"/><line x1="124.3" y1="153.0" x2="128.0" y2="98.1"/><line x1="124.3" y1="153.0" x2="131.1" y2="181.6"/><line x1="261.6" y1="29.2" x2="167.7" y2="26.7"/><line x1="276.1" y1="124.4" x2="173.9" y2="124.9"/><line x1="224.6" y1="131.1" x2="173.9" y2="124.9"/><line x1="180.9" y1="151.1" x2="173.9" y2="124.9"/><line x1="276.1" y1="124.4" x2="180.9" y2="151.1"/><line x1="180.9" y1="151.1" x2="224.6" y2="131.1"/><line x1="256.2" y1="102.5" x2="180.9" y2="151.1"/><line x1="297.6" y1="243.3" x2="195.4" y2="243.1"/><line x1="251.4" y1="225.8" x2="195.4" y2="243.1"/><line x1="256.2" y1="102.5" x2="224.6" y2="131.1"/><line x1="224.6" y1="131.1" x2="252.2" y2="71.7"/><line x1="280.3" y1="77.6" x2="224.6" y2="131.1"/><line x1="276.1" y1="124.4" x2="224.6" y2="131.1"/><line x1="297.6" y1="243.3" x2="228.3" y2="174.7"/><line x1="228.3" y1="174.7" x2="309.1" y2="207.5"/><line x1="251.4" y1="225.8" x2="228.3" y2="174.7"/><line x1="276.1" y1="124.4" x2="228.3" y2="174.7"/><line x1="256.2" y1="102.5" x2="228.3" y2="174.7"/><line x1="228.3" y1="174.7" x2="267.9" y2="197.9"/><line x1="251.4" y1="225.8" x2="330.0" y2="226.1"/><line x1="297.6" y1="243.3" x2="251.4" y2="225.8"/><line x1="251.4" y1="225.8" x2="267.9" y2="197.9"/><line x1="251.4" y1="225.8" x2="309.1" y2="207.5"/><line x1="261.6" y1="29.2" x2="252.2" y2="71.7"/><line x1="276.1" y1="124.4" x2="252.2" y2="71.7"/><line x1="256.2" y1="102.5" x2="252.2" y2="71.7"/><line x1="308.2" y1="31.5" x2="252.2" y2="71.7"/><line x1="280.3" y1="77.6" x2="252.2" y2="71.7"/><line x1="256.2" y1="102.5" x2="280.3" y2="77.6"/><line x1="256.2" y1="102.5" x2="276.1" y2="124.4"/><line x1="256.2" y1="102.5" x2="261.6" y2="29.2"/><line x1="261.6" y1="29.2" x2="340.4" y2="18.7"/><line x1="308.2" y1="31.5" x2="261.6" y2="29.2"/><line x1="261.6" y1="29.2" x2="341.6" y2="55.1"/><line x1="261.6" y1="29.2" x2="280.3" y2="77.6"/><line x1="309.1" y1="207.5" x2="267.9" y2="197.9"/><line x1="297.6" y1="243.3" x2="267.9" y2="197.9"/><line x1="267.9" y1="197.9" x2="330.0" y2="226.1"/><line x1="276.1" y1="124.4" x2="267.9" y2="197.9"/><line x1="276.1" y1="124.4" x2="280.3" y2="77.6"/><line x1="343.7" y1="83.7" x2="280.3" y2="77.6"/><line x1="280.3" y1="77.6" x2="341.6" y2="55.1"/><line x1="308.2" y1="31.5" x2="280.3" y2="77.6"/><line x1="280.3" y1="77.6" x2="340.4" y2="18.7"/><line x1="297.6" y1="243.3" x2="368.3" y2="231.1"/><line x1="297.6" y1="243.3" x2="309.1" y2="207.5"/><line x1="297.6" y1="243.3" x2="393.7" y2="242.6"/><line x1="297.6" y1="243.3" x2="330.0" y2="226.1"/><line x1="308.2" y1="31.5" x2="341.6" y2="55.1"/><line x1="308.2" y1="31.5" x2="340.4" y2="18.7"/><line x1="308.2" y1="31.5" x2="343.7" y2="83.7"/><line x1="309.1" y1="207.5" x2="368.3" y2="231.1"/><line x1="309.1" y1="207.5" x2="330.0" y2="226.1"/><line x1="373.1" y1="183.2" x2="309.1" y2="207.5"/><line x1="393.7" y1="242.6" x2="330.0" y2="226.1"/><line x1="330.0" y1="226.1" x2="368.3" y2="231.1"/><line x1="373.1" y1="183.2" x2="330.0" y2="226.1"/><line x1="343.7" y1="83.7" x2="340.4" y2="18.7"/><line x1="341.6" y1="55.1" x2="340.4" y2="18.7"/><line x1="388.6" y1="53.1" x2="340.4" y2="18.7"/><line x1="343.7" y1="83.7" x2="341.6" y2="55.1"/><line x1="402.0" y1="84.1" x2="341.6" y2="55.1"/><line x1="388.6" y1="53.1" x2="341.6" y2="55.1"/><line x1="343.7" y1="83.7" x2="388.6" y2="53.1"/><line x1="402.0" y1="84.1" x2="343.7" y2="83.7"/><line x1="420.6" y1="202.8" x2="368.3" y2="231.1"/><line x1="393.7" y1="242.6" x2="368.3" y2="231.1"/><line x1="373.1" y1="183.2" x2="368.3" y2="231.1"/><line x1="437.5" y1="253.1" x2="368.3" y2="231.1"/><line x1="373.1" y1="183.2" x2="393.7" y2="242.6"/><line x1="373.1" y1="183.2" x2="437.5" y2="253.1"/><line x1="373.1" y1="183.2" x2="393.9" y2="130.0"/><line x1="373.1" y1="183.2" x2="420.6" y2="202.8"/><line x1="373.1" y1="183.2" x2="461.4" y2="215.5"/><line x1="373.1" y1="183.2" x2="444.8" y2="181.1"/><line x1="402.0" y1="84.1" x2="388.6" y2="53.1"/><line x1="388.6" y1="53.1" x2="393.9" y2="130.0"/><line x1="455.3" y1="25.3" x2="388.6" y2="53.1"/><line x1="388.6" y1="53.1" x2="445.7" y2="102.2"/><line x1="393.7" y1="242.6" x2="461.4" y2="215.5"/><line x1="393.7" y1="242.6" x2="437.5" y2="253.1"/><line x1="393.7" y1="242.6" x2="420.6" y2="202.8"/><line x1="402.0" y1="84.1" x2="393.9" y2="130.0"/><line x1="445.7" y1="102.2" x2="393.9" y2="130.0"/><line x1="446.0" y1="136.0" x2="393.9" y2="130.0"/><line x1="444.8" y1="181.1" x2="393.9" y2="130.0"/><line x1="446.0" y1="136.0" x2="402.0" y2="84.1"/><line x1="402.0" y1="84.1" x2="445.7" y2="102.2"/><line x1="455.3" y1="25.3" x2="402.0" y2="84.1"/><line x1="444.8" y1="181.1" x2="420.6" y2="202.8"/><line x1="446.0" y1="136.0" x2="420.6" y2="202.8"/><line x1="420.6" y1="202.8" x2="461.4" y2="215.5"/><line x1="420.6" y1="202.8" x2="437.5" y2="253.1"/><line x1="444.8" y1="181.1" x2="437.5" y2="253.1"/><line x1="437.5" y1="253.1" x2="461.4" y2="215.5"/><line x1="446.0" y1="136.0" x2="444.8" y2="181.1"/><line x1="444.8" y1="181.1" x2="445.7" y2="102.2"/><line x1="444.8" y1="181.1" x2="461.4" y2="215.5"/><line x1="455.3" y1="25.3" x2="445.7" y2="102.2"/><line x1="446.0" y1="136.0" x2="445.7" y2="102.2"/><line x1="446.0" y1="136.0" x2="461.4" y2="215.5"/></g><g class="ev-div__nodes"><circle cx="308.2" cy="31.5" r="2.2"/><circle cx="256.2" cy="102.5" r="2.2"/><circle cx="45.6" cy="36.0" r="2.2"/><circle cx="70.0" cy="68.0" r="2.2"/><circle cx="297.6" cy="243.3" r="2.2"/><circle cx="455.3" cy="25.3" r="2.2"/><circle cx="402.0" cy="84.1" r="2.2"/><circle cx="79.2" cy="42.5" r="2.2"/><circle cx="95.7" cy="154.7" r="2.2"/><circle cx="261.6" cy="29.2" r="2.2"/><circle cx="40.9" cy="63.8" r="2.2"/><circle cx="373.1" cy="183.2" r="2.2"/><circle cx="124.3" cy="153.0" r="2.2"/><circle cx="251.4" cy="225.8" r="2.2"/><circle cx="343.7" cy="83.7" r="2.2"/><circle cx="31.7" cy="175.7" r="2.2"/><circle cx="276.1" cy="124.4" r="2.2"/><circle cx="393.7" cy="242.6" r="2.2"/><circle cx="228.3" cy="174.7" r="2.2"/><circle cx="280.3" cy="77.6" r="2.2"/><circle cx="15.9" cy="115.4" r="2.2"/><circle cx="180.9" cy="151.1" r="2.2"/><circle cx="444.8" cy="181.1" r="2.2"/><circle cx="420.6" cy="202.8" r="2.2"/><circle cx="60.8" cy="167.5" r="2.2"/><circle cx="108.4" cy="53.3" r="2.2"/><circle cx="167.7" cy="26.7" r="2.2"/><circle cx="14.1" cy="50.6" r="2.2"/><circle cx="59.9" cy="102.0" r="2.2"/><circle cx="25.5" cy="225.6" r="2.2"/><circle cx="128.0" cy="98.1" r="2.2"/><circle cx="224.6" cy="131.1" r="2.2"/><circle cx="388.6" cy="53.1" r="2.2"/><circle cx="89.5" cy="200.8" r="2.2"/><circle cx="131.1" cy="181.6" r="2.2"/><circle cx="437.5" cy="253.1" r="2.2"/><circle cx="445.7" cy="102.2" r="2.2"/><circle cx="393.9" cy="130.0" r="2.2"/><circle cx="309.1" cy="207.5" r="2.2"/><circle cx="195.4" cy="243.1" r="2.2"/><circle cx="341.6" cy="55.1" r="2.2"/><circle cx="73.2" cy="234.2" r="2.2"/><circle cx="173.9" cy="124.9" r="2.2"/><circle cx="267.9" cy="197.9" r="2.2"/><circle cx="330.0" cy="226.1" r="2.2"/><circle cx="368.3" cy="231.1" r="2.2"/><circle cx="113.3" cy="244.5" r="2.2"/><circle cx="461.4" cy="215.5" r="2.2"/><circle cx="87.0" cy="118.4" r="2.2"/><circle cx="340.4" cy="18.7" r="2.2"/><circle cx="43.1" cy="252.4" r="2.2"/><circle cx="252.2" cy="71.7" r="2.2"/></g><path class="ev-div__route ev-div__route--1" d="M36.0 136.0 L87.0 118.4 L173.9 124.9 L224.6 131.1 L280.3 77.6 L343.7 83.7 L402.0 84.1 L446.0 136.0" pathLength="1"/><path class="ev-div__route ev-div__route--2" d="M36.0 136.0 L60.8 167.5 L89.5 200.8 L113.3 244.5 L195.4 243.1 L251.4 225.8 L309.1 207.5 L373.1 183.2 L393.9 130.0 L446.0 136.0" pathLength="1"/><path class="ev-div__route ev-div__route--3" d="M36.0 136.0 L59.9 102.0 L79.2 42.5 L167.7 26.7 L261.6 29.2 L341.6 55.1 L388.6 53.1 L445.7 102.2 L446.0 136.0" pathLength="1"/><circle class="ev-div__start" cx="36" cy="136" r="6"/><g class="ev-div__goal"><circle class="ev-div__halo" cx="446" cy="136" r="12"/><circle cx="446" cy="136" r="5.5"/></g></svg>{% endif %}
 </div>
+<p class="ev-fig__meta"><span class="ev-fig__num">Fig. 1</span><span>Research</span><span>IEEE Access</span><span>2026</span></p>
+<h3 class="ev-fig__title">Generating diverse trajectories</h3>
+<p class="ev-fig__text">Roadmap search combined with sampling-based motion planning finds routes that differ in meaningful ways, not just in small details. Three routes, one roadmap, no shared edges.</p>
+<p class="ev-fig__links"><a class="ev-textlink" href="research/publications/#plaku-2026-diverse">Read the paper</a><a class="ev-fig__alt" href="research/#motion">All research directions</a></p>
+</article>
 
-<div class="ev-door" markdown>
-:lucide-chess-pawn:{ .ev-door__piece }
-
-### Students
-
-Courses, office hours and thesis topics.
-
-- [Courses](teaching/index.md)
-- [Office hours](teaching/index.md#for-students)
-- [Thesis topics](teaching/index.md#thesis)
+<article class="ev-fig ev-fig--learning">
+<div class="ev-fig__media ev-fig__media--path" aria-hidden="true">
+<span>OOP</span><i></i><span>DSA</span><i></i><span>ML</span><i></i><span class="is-next">Thesis</span>
 </div>
+<p class="ev-fig__meta"><span class="ev-fig__num">Fig. 2</span><span>Teaching</span><span>Open materials</span></p>
+<h3 class="ev-fig__title">Three open courses</h3>
+<p class="ev-fig__text">Java OOP, Data Structures &amp; Algorithms and Machine Learning, each built around one real project, with every material free to anyone.</p>
+<p class="ev-fig__links"><a class="ev-textlink" href="teaching/">Teaching &amp; Mentoring</a></p>
+</article>
 
-<div class="ev-door" markdown>
-:lucide-chess-rook:{ .ev-door__piece }
-
-### Institutions and partners
-
-AI and robotics programs, from high school to companies.
-
-- [Initiatives](initiatives/index.md)
-- [CV](about/index.md#career)
-- [Contact](about/index.md#contact)
+<article class="ev-fig ev-fig--building" data-reveal>
+<div class="ev-fig__media{% if not hb.photo %} ev-fig__media--drawing{% endif %}">
+{% if hb.photo %}<img src="{{ hb.photo }}" alt="{{ hb.alt or 'RoboTech, the national high-school robotics competition' }}" loading="lazy" width="1280" height="720">{% else %}<svg class="ev-reach__svg" viewBox="0 0 300 270" role="img" aria-labelledby="ev-reach-mini-title"><title id="ev-reach-mini-title">One centre reaching three trainers, and each trainer reaching three more students: impact that multiplies</title><g class="ev-reach__rings"><circle cx="150" cy="138" r="62"/><circle cx="150" cy="138" r="116"/></g><g class="ev-reach__e1"><line x1="150" y1="138" x2="150.0" y2="76.0" pathLength="1" style="--i:0"/><line x1="150" y1="138" x2="203.7" y2="169.0" pathLength="1" style="--i:1"/><line x1="150" y1="138" x2="96.3" y2="169.0" pathLength="1" style="--i:2"/></g><g class="ev-reach__e2"><line x1="150.0" y1="76.0" x2="102.8" y2="32.0" pathLength="1" style="--i:0"/><line x1="150.0" y1="76.0" x2="150.0" y2="22.0" pathLength="1" style="--i:1"/><line x1="150.0" y1="76.0" x2="197.2" y2="32.0" pathLength="1" style="--i:2"/><line x1="203.7" y1="169.0" x2="265.4" y2="150.1" pathLength="1" style="--i:3"/><line x1="203.7" y1="169.0" x2="250.5" y2="196.0" pathLength="1" style="--i:4"/><line x1="203.7" y1="169.0" x2="218.2" y2="231.8" pathLength="1" style="--i:5"/><line x1="96.3" y1="169.0" x2="81.8" y2="231.8" pathLength="1" style="--i:6"/><line x1="96.3" y1="169.0" x2="49.5" y2="196.0" pathLength="1" style="--i:7"/><line x1="96.3" y1="169.0" x2="34.6" y2="150.1" pathLength="1" style="--i:8"/></g><g class="ev-reach__n2"><circle cx="102.8" cy="32.0" r="4.5" style="--i:0"/><circle cx="150.0" cy="22.0" r="4.5" style="--i:1"/><circle cx="197.2" cy="32.0" r="4.5" style="--i:2"/><circle cx="265.4" cy="150.1" r="4.5" style="--i:3"/><circle cx="250.5" cy="196.0" r="4.5" style="--i:4"/><circle cx="218.2" cy="231.8" r="4.5" style="--i:5"/><circle cx="81.8" cy="231.8" r="4.5" style="--i:6"/><circle cx="49.5" cy="196.0" r="4.5" style="--i:7"/><circle cx="34.6" cy="150.1" r="4.5" style="--i:8"/></g><g class="ev-reach__n1"><circle cx="150.0" cy="76.0" r="7" style="--i:0"/><circle cx="203.7" cy="169.0" r="7" style="--i:1"/><circle cx="96.3" cy="169.0" r="7" style="--i:2"/></g><g class="ev-reach__core"><circle class="ev-reach__halo" cx="150" cy="138" r="20"/><circle cx="150" cy="138" r="11"/></g><text class="ev-reach__label" x="150" y="178">trainers</text><text class="ev-reach__label" x="238" y="264">students</text></svg>{% endif %}
 </div>
+<p class="ev-fig__meta"><span class="ev-fig__num">Fig. 3</span><span>Building</span><span>National competition</span></p>
+<h3 class="ev-fig__title">RoboTech</h3>
+<p class="ev-fig__text">Albania's national robotics competition for high-school teams, organized by UMT. I co-lead it and train the trainers.</p>
+<p class="ev-fig__links"><a class="ev-textlink" href="initiatives/">Initiatives</a></p>
+</article>
 
 </div>
 </section>
 
-{% set latest = (publications | selectattr("type", "equalto", "journal") | list)[0] %}
 <section class="ev-section" markdown>
 
 ## Now
@@ -96,13 +101,12 @@ AI and robotics programs, from high school to companies.
 
 <div class="ev-now__side">
 
-<a class="ev-nowcard" href="research/publications/#{{ latest.id }}">
-<span class="ev-now__label">Latest journal article</span>
-<span class="ev-nowcard__meta"><span>{{ latest.year }}</span><span class="ev-q__venue">{{ latest.short }}</span></span>
-<strong>{{ latest.title }}</strong>
-<span class="ev-nowcard__more">Read on Publications</span>
+{% if home.focus %}<a class="ev-nowcard ev-nowcard--focus" href="{{ home.focus.link or 'research/' }}">
+<span class="ev-now__label">Current focus</span>
+<strong>{{ home.focus.text }}</strong>
+<span class="ev-nowcard__more">Research directions</span>
 </a>
-
+{% endif %}
 <a class="ev-nowcard ev-nowcard--call" href="teaching/#thesis">
 <span class="ev-now__label">Open call</span>
 <strong>{{ topics | selectattr("status", "equalto", "open") | list | length }} thesis topics are open</strong>

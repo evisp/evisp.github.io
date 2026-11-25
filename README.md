@@ -10,6 +10,7 @@ Where things live:
 - `docs/`                    pages (Markdown)
 - `data/publications.yml`    papers, rendered on Research > Publications
 - `data/topics.yml`          thesis topics, rendered on Teaching & Mentoring
+- `data/home.yml`            Current focus sentence and Selected work photo/video slots
 - `data/news.yml`            Recent moves on the home page (newest first; kind: milestone, paper, program, event, talk)
 - `data/research.yml`        research directions and questions
 - `data/cv.yml`              roles on the CV career chart

@@ -3,6 +3,11 @@
 # link: optional, a site path (research/publications/#id) or a full URL
 
 news:
+  - label: Nov 2026
+    kind: milestone
+    text: "Took up the role of Vice Rector for Research, AI and Projects at University Metropolitan Tirana."
+    link: about/
+
   - label: Oct 2026
     kind: milestone
     text: "Defended my PhD in Artificial Intelligence and Intelligent Systems at UMT, on enhancing the autonomy of mobile robots in complex environments."

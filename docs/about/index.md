@@ -45,9 +45,10 @@ guidance. The same idea shapes how I teach: I want students to reach the point
 where they can work through a hard problem on their own. Thesis topics often
 grow out of my research, and strong theses can turn into new papers.
 
-I lecture at University Metropolitan Tirana, where I am Program Director for AI
-and where I completed my PhD in Artificial Intelligence and Intelligent Systems,
-on the autonomy of mobile robots in complex environments. At Holberton School I
+At University Metropolitan Tirana I am Vice Rector for Research, AI and
+Projects and Program Director for AI. I also lecture there, and completed my
+PhD in Artificial Intelligence and Intelligent Systems on the autonomy of
+mobile robots in complex environments. At Holberton School I
 lead AI education and the machine learning curriculum. Away from work you will
 find me at a chessboard or on a soccer pitch, and I enjoy analysing a match
 almost as much as playing one.
@@ -62,7 +63,7 @@ almost as much as playing one.
 <dl class="ev-sheet__rows">
 <div><dt>Research</dt><dd>Motion planning, risk-aware navigation, predictive control, perception</dd></div>
 <div><dt>Teaching</dt><dd>Data Structures &amp; Algorithms, OOP in Java, Machine Learning, Deep Learning</dd></div>
-<div><dt>Leading</dt><dd>AI program at UMT; ML curriculum at Holberton</dd></div>
+<div><dt>Leading</dt><dd>Vice Rector for Research, AI and Projects, UMT; ML curriculum at Holberton</dd></div>
 <div><dt>Languages</dt><dd>Albanian, English (C2), Italian (C1), German (B1)</dd></div>
 </dl>
 <div class="ev-sheet__stub">
@@ -116,15 +117,15 @@ Twenty years of studying, university teaching and building AI programs.
 <div class="ev-lanes">
 <div class="ev-lanes__axis">
 {% for t in cv_axis.ticks %}<span style="left: {{ ((t - a0) / span * 100) | round(2) }}%">{{ t }}</span>{% endfor %}
-<span class="ev-lanes__now" style="left: {{ ((2026.75 - a0) / span * 100) | round(2) }}%">now</span>
+<span class="ev-lanes__now" style="left: {{ ((2026.92 - a0) / span * 100) | round(2) }}%">now</span>
 </div>
 {% for lane in cv_lanes %}
 <div class="ev-lane ev-lane--{{ lane.id }}">
 <div class="ev-lane__name">{{ lane.name }}</div>
 <div class="ev-lane__track">
 {% for t in cv_axis.ticks %}<i class="ev-lane__tick" style="left: {{ ((t - a0) / span * 100) | round(2) }}%"></i>{% endfor %}
-{% for r in cv_roles if r.lane == lane.id %}{% set e = r.end if r.end else 2026.75 %}{% set w = ((e - r.start) / span * 100) | round(2) %}
-<div class="ev-bar{% if not r.end %} ev-bar--ongoing{% endif %}{% if w < 5 %} ev-bar--short{% endif %}" tabindex="0" style="left: {{ ((r.start - a0) / span * 100) | round(2) }}%; width: {{ w }}%">
+{% for r in cv_roles if r.lane == lane.id %}{% set e = r.end if r.end else 2026.92 %}{% set w = ((e - r.start) / span * 100) | round(2) %}
+<div class="ev-bar{% if not r.end %} ev-bar--ongoing{% endif %}{% if w < 5 %} ev-bar--short{% endif %}{% if ((r.start - a0) / span * 100) > 85 %} ev-bar--end{% endif %}" tabindex="0" style="left: {{ ((r.start - a0) / span * 100) | round(2) }}%; width: {{ w }}%">
 <span class="ev-bar__label">{{ r.label }}</span>
 <span class="ev-bar__tip" role="tooltip"><strong>{{ r.title }}</strong>{{ r.place }}, {{ r.start | int }} to {{ (r.end | int) if r.end else "present" }}</span>
 </div>
@@ -177,7 +178,7 @@ Twenty years of studying, university teaching and building AI programs.
 
 <div class="ev-orgbio">
 <p class="ev-orgbio__label">Short bio for organizers</p>
-<p class="ev-orgbio__text" id="ev-orgbio">Dr. Evis Plaku is an AI researcher, lecturer and mentor at University Metropolitan Tirana, working on motion planning and safe navigation for autonomous robots.</p>
+<p class="ev-orgbio__text" id="ev-orgbio">Dr. Evis Plaku is an AI researcher, lecturer and mentor, and Vice Rector for Research, AI and Projects at University Metropolitan Tirana, working on motion planning and safe navigation for autonomous robots.</p>
 <button type="button" class="ev-copy" data-copy-from="#ev-orgbio" aria-label="Copy short bio">Copy</button>
 </div>
 

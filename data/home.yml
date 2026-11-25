@@ -1,0 +1,18 @@
+# Home page settings.
+
+home:
+
+  # The "Current focus" card under Now: one sentence on what you are working on.
+  focus:
+    text: "Predictive control that decides how far ahead a robot should look, and how fast it should go, when people and vehicles move around it."
+    link: research/#control
+
+  # Selected work. Each slot shows a drawing until its file is added.
+  # Remove the "# " in front of a line once the file is in place.
+  research:
+    # poster: assets/research/diverse-trajectories.jpg   # 16:9 still, about 1280x720
+    # video: assets/research/diverse-trajectories.mp4    # plays when the picture is clicked
+    # alt: "One sentence describing the picture"
+  robotech:
+    # photo: assets/initiatives/robotech.jpg             # landscape photo, about 1280x720
+    # alt: "One sentence describing the photo"

@@ -104,7 +104,7 @@ document$.subscribe(function () {
       holder.className = "ev-media__frame";
       if (frame.dataset.video) {
         const video = document.createElement("video");
-        video.src = "../" + frame.dataset.video;
+        video.src = frame.dataset.video;
         video.controls = true;
         video.autoplay = true;
         video.playsInline = true;
@@ -123,4 +123,23 @@ document$.subscribe(function () {
       frame.replaceWith(holder);
     });
   });
+});
+
+// Start a figure's drawing when it scrolls into view, so visitors actually see it.
+document$.subscribe(function () {
+  const items = document.querySelectorAll("[data-reveal]");
+  if (!items.length) return;
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (el) { el.classList.add("is-visible"); });
+    return;
+  }
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+  items.forEach(function (el) { io.observe(el); });
 });

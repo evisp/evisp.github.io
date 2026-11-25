@@ -68,7 +68,7 @@ by design, and adapt as the world around them changes.
 {% for q in questions if q.direction == d.id %}
 <article class="ev-q ev-q--{{ q.status }}{% if q.media %} ev-q--media{% endif %}">
 {% if q.media %}<figure class="ev-media">
-{% if q.media.video or q.media.youtube %}<button type="button" class="ev-media__frame" data-video="{{ q.media.video or '' }}" data-youtube="{{ q.media.youtube or '' }}" aria-label="Play video: {{ q.question }}">
+{% if q.media.video or q.media.youtube %}<button type="button" class="ev-media__frame" data-video="{{ ('../' ~ q.media.video) if q.media.video else '' }}" data-youtube="{{ q.media.youtube or '' }}" aria-label="Play video: {{ q.question }}">
 <img src="../{{ q.media.poster }}" alt="{{ q.media.alt or q.question }}" loading="lazy" width="1280" height="720">
 <span class="ev-media__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
 {% if q.media.length %}<span class="ev-media__length">{{ q.media.length }}</span>{% endif %}
