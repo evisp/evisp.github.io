@@ -17,7 +17,7 @@
   37. Research: dissertation, media, invitation
   38. Teaching: philosophy loop
   39. Home: credentials, audience bar, figures
-  40. Essays: pull quotes, beats, quotations, breaks
+  40. Essays: subtitle, painting, pull quotes, beats, quotations
    ========================================================================== */
 
 /* 1. Fonts (self-hosted, SIL Open Font License) ---------------------------- */
@@ -5075,7 +5075,7 @@ body {
   z-index: 5;
 }
 
-/* 40. Essays: pull quotes, beats, quotations, breaks, the tower -------------
+/* 40. Essays: subtitle, painting, pull quotes, beats, quotations, breaks ----
    How to write them in a post (see README, "Writing an essay"):
      a paragraph, then { .ev-pull } on the next line  -> pull quote
      a short line, then { .ev-beat } on the next line -> centred beat
@@ -5116,8 +5116,9 @@ body {
   letter-spacing: -0.015em;
 }
 
-.md-content--post:has(a[href*="category/essays"]) .md-typeset h1 + p::first-letter,
-.md-content--post:has(a[href*="category/essays"]) .md-typeset .ev-langnote + p::first-letter {
+.md-content--post:has(a[href*="category/essays"]) .md-typeset h1 + p:not(.ev-subtitle):not(.ev-langnote)::first-letter,
+.md-content--post:has(a[href*="category/essays"]) .md-typeset .ev-langnote + p::first-letter,
+.md-content--post:has(a[href*="category/essays"]) .md-typeset figure.ev-art + p::first-letter {
   float: left;
   margin: 0.08em 0.14em 0 0;
   padding: 0.12em 0.14em 0.02em;
@@ -5132,7 +5133,8 @@ body {
   color: var(--ev-oxblood);
 }
 
-.md-content--post:has(a[href*="category/essays"]) .md-typeset .ev-langnote + p {
+.md-content--post:has(a[href*="category/essays"]) .md-typeset .ev-langnote + p,
+.md-content--post:has(a[href*="category/essays"]) .md-typeset figure.ev-art + p {
   font-size: 1rem;
 }
 
@@ -5210,79 +5212,65 @@ body {
   background: radial-gradient(circle, var(--ev-teal-ink) 2.2px, transparent 2.7px) center / 18px 6px repeat-x;
 }
 
-/* The tower drawing */
-.md-typeset figure.ev-babel {
+/* Subtitle under an essay's title */
+.md-content--post .md-typeset > p.ev-subtitle,
+.md-post--excerpt .md-post__content > p.ev-subtitle {
+  max-width: 30em;
+  margin: -1.3rem 0 1.1rem;
+  font-family: var(--ev-serif);
+  font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--ev-ink-2);
+}
+
+.md-post--excerpt .md-post__content > p.ev-subtitle {
+  margin: -0.3rem 0 0.6rem;
+  font-size: 0.95rem;
+}
+
+/* A painting or photo at the top of an essay */
+.md-typeset figure.ev-art {
   display: block;
   width: 100%;
-  max-width: 34em;
-  margin: 1.8rem 0 2.2rem;
-  padding: 1rem 1rem 0.6rem;
-  border: 1px solid var(--ev-line);
-  border-radius: var(--ev-r);
-  background-color: var(--ev-sheet);
-  background-image:
-    linear-gradient(var(--ev-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--ev-grid) 1px, transparent 1px);
-  background-size: 16px 16px;
+  max-width: 36em;
+  margin: 0 0 1.8rem;
   font-size: 0.92rem;
 }
 
-.ev-babel__svg {
+.md-typeset figure.ev-art img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 1280 / 934;
+  border-radius: var(--ev-r);
+  box-shadow: 0 0 0 1px var(--ev-line);
 }
 
-.ev-babel__l,
-.ev-babel__odd {
-  fill: none;
-  stroke-linecap: round;
-  stroke-width: 4.6;
+.md-typeset figure.ev-art figcaption {
+  max-width: none;
+  margin: 0.55rem 0 0;
+  font-family: var(--ev-sans);
+  font-size: 0.7rem;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--ev-muted);
 }
 
-.ev-babel__l { stroke: color-mix(in srgb, var(--ev-ink) 30%, transparent); }
-.ev-babel__odd { stroke: var(--ev-teal-ink); stroke-width: 5; }
-.ev-babel__ledge { stroke: color-mix(in srgb, var(--ev-ink) 16%, transparent); stroke-width: 1.2; }
-.ev-babel__ground { stroke: color-mix(in srgb, var(--ev-ink) 28%, transparent); stroke-width: 1.4; }
-.ev-babel__open {
-  fill: none;
-  stroke: var(--ev-muted);
-  stroke-width: 1.2;
-  stroke-dasharray: 4 4;
-  opacity: 0.7;
+/* On the Writing list the painting becomes a wide strip */
+.md-post--excerpt figure.ev-art {
+  margin: 0.4rem 0 0.9rem;
 }
 
-/* It builds itself, line by line, when it scrolls into view */
-@media (prefers-reduced-motion: no-preference) {
-  .ev-babel[data-reveal] .ev-babel__l,
-  .ev-babel[data-reveal] .ev-babel__odd,
-  .ev-babel[data-reveal] .ev-babel__open {
-    opacity: 0;
-  }
-
-  .ev-babel[data-reveal].is-visible .ev-babel__l {
-    animation: ev-babel-in 0.5s ease-out forwards;
-    animation-delay: calc(var(--i) * 0.09s);
-  }
-
-  .ev-babel[data-reveal].is-visible .ev-babel__odd {
-    animation: ev-babel-in 0.7s ease-out forwards;
-    animation-delay: 1.8s;
-  }
-
-  .ev-babel[data-reveal].is-visible .ev-babel__open {
-    animation: ev-babel-open 0.6s ease-out forwards;
-    animation-delay: 1.45s;
-  }
+.md-post--excerpt figure.ev-art img {
+  aspect-ratio: 16 / 6;
+  object-fit: cover;
+  object-position: 50% 38%;
 }
 
-@keyframes ev-babel-in {
-  from { opacity: 0; transform: translateY(5px); }
-  to   { opacity: 1; transform: none; }
-}
-
-@keyframes ev-babel-open {
-  to { opacity: 0.7; }
+.md-post--excerpt figure.ev-art figcaption {
+  display: none;
 }
 
 .md-content--post .md-typeset .footnote {

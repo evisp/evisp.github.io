@@ -1,17 +1,25 @@
 ---
 date:
   created: 2026-07-06
-slug: kulla-jone-e-babelit
+slug: qartesi-e-frikshme
 categories:
   - Essays
 description: "Një ese në shqip për theksin statistikor të modeleve gjuhësore, dhe çfarë humbet mendimi kur të gjithë shkruajmë njësoj."
-image: assets/images/social/kulla-jone-e-babelit.png
+image: assets/writing/bruegel-tower-of-babel.jpg
 ---
 
-# Kulla jonë e Babelit
+# Qartësi e frikshme
+
+Babeli i fjalive të bukura
+{ .ev-subtitle }
 
 In Albanian. An essay on how language models smooth the way we write, and what that costs learning.
 { .ev-langnote lang="en" data-page-lang="sq" }
+
+<figure class="ev-art" markdown>
+![Kulla e Babelit nga Pieter Bruegel Plaku: një kullë e madhe spirale e papërfunduar mbi një qytet porti.](../../assets/writing/bruegel-tower-of-babel.jpg)
+<figcaption>Pieter Bruegel Plaku, <em>Kulla e Babelit</em> (1563). Kunsthistorisches Museum, Vjenë.</figcaption>
+</figure>
 
 Qershori ishte për mua një muaj i mbushur me lexime raportesh, drafte temash
 diplome që udhëhiqja, e artikuj shkencorë që duhej të shkruaja. Pavarësisht se
@@ -20,10 +28,6 @@ bën përshtypje: teksti është i lëmuar shumë më përpara se mendimi të je
 thelluar.
 
 <!-- more -->
-
-<figure class="ev-babel" data-reveal markdown>
-<svg class="ev-babel__svg" viewBox="0 18 640 324" role="img" aria-label="Një kullë e ndërtuar nga rreshta teksti me të njëjtin ritëm, me një rresht të vetëm që e thyen ritmin; majat e saj janë ende të pandërtuara."><path class="ev-babel__ledge" d="M64 330h512"/><path class="ev-babel__l" style="--i:0" d="M70 324h34M114 324h20M144 324h28M182 324h12M204 324h24M238 324h31M279 324h16M305 324h22M337 324h34M381 324h20M411 324h28M449 324h12M471 324h24M505 324h31M546 324h16"/><path class="ev-babel__l" style="--i:1" d="M70 313h34M114 313h20M144 313h28M182 313h12M204 313h24M238 313h31M279 313h16M305 313h22M337 313h34M381 313h20M411 313h28M449 313h12M471 313h24M505 313h31M546 313h16"/><path class="ev-babel__l" style="--i:2" d="M70 302h34M114 302h20M144 302h28M182 302h12M204 302h24M238 302h31M279 302h16M305 302h22M337 302h34M381 302h20M411 302h28M449 302h12M471 302h24M505 302h31M546 302h16"/><path class="ev-babel__ledge" d="M102 288h436"/><path class="ev-babel__l" style="--i:3" d="M108 282h34M152 282h20M182 282h28M220 282h12M242 282h24M276 282h31M317 282h16M343 282h22M375 282h34M419 282h20M449 282h28M487 282h12M509 282h23"/><path class="ev-babel__l" style="--i:4" d="M108 271h34M152 271h20M182 271h28M220 271h12M242 271h24M276 271h31M317 271h16M343 271h22M375 271h34M419 271h20M449 271h28M487 271h12M509 271h23"/><path class="ev-babel__l" style="--i:5" d="M108 260h34M152 260h20M182 260h28M220 260h12M242 260h24M276 260h31M317 260h16M343 260h22M375 260h34M419 260h20M449 260h28M487 260h12M509 260h23"/><path class="ev-babel__ledge" d="M140 246h360"/><path class="ev-babel__l" style="--i:6" d="M146 240h34M190 240h20M220 240h28M258 240h12M280 240h24M314 240h31M355 240h16M381 240h22M413 240h34M457 240h20M487 240h7"/><path class="ev-babel__odd" style="--i:7" d="M142 229h9M161 229h41M212 229h6M228 229h17M255 229h52M317 229h11M338 229h26M374 229h8M392 229h33M435 229h9M454 229h41M505 229h6"/><path class="ev-babel__l" style="--i:8" d="M146 218h34M190 218h20M220 218h28M258 218h12M280 218h24M314 218h31M355 218h16M381 218h22M413 218h34M457 218h20M487 218h7"/><path class="ev-babel__ledge" d="M178 204h284"/><path class="ev-babel__l" style="--i:9" d="M184 198h34M228 198h20M258 198h28M296 198h12M318 198h24M352 198h31M393 198h16M419 198h22M451 198h5"/><path class="ev-babel__l" style="--i:10" d="M184 187h34M228 187h20M258 187h28M296 187h12M318 187h24M352 187h31M393 187h16M419 187h22M451 187h5"/><path class="ev-babel__l" style="--i:11" d="M184 176h34M228 176h20M258 176h28M296 176h12M318 176h24M352 176h31M393 176h16M419 176h22M451 176h5"/><path class="ev-babel__ledge" d="M216 162h208"/><path class="ev-babel__l" style="--i:12" d="M222 156h34M266 156h20M296 156h28M334 156h12M356 156h24M390 156h28"/><path class="ev-babel__l" style="--i:13" d="M222 145h34M266 145h20M296 145h28M334 145h12M356 145h24M390 145h28"/><path class="ev-babel__l" style="--i:14" d="M222 134h34M266 134h20M296 134h28M334 134h12M356 134h24M390 134h28"/><rect class="ev-babel__open" x="260" y="89" width="120" height="33" rx="3"/><rect class="ev-babel__open" x="290" y="47" width="60" height="33" rx="3"/><path class="ev-babel__ground" d="M40 330H600"/></svg>
-</figure>
 
 Detyrat e studentëve, shënimet e pedagogëve, raportet e profesionistëve po
 bëhen më cilësore: fjali të pastra, të rregullta, e të shkruara qartë.

@@ -26,7 +26,7 @@ Research videos and pictures:
 
 ## Writing an essay
 
-1. Copy `docs/writing/posts/kulla-jone-e-babelit.md` to a new file in the same
+1. Copy `docs/writing/posts/qartesi-e-frikshme.md` to a new file in the same
    folder, e.g. `docs/writing/posts/my-new-essay.md`.
 2. Change the top block: `created` (publish date), `slug` (the web address,
    plain letters only, no ë/ç), `categories` (Essays, Notes or Ancient
@@ -34,8 +34,10 @@ Research videos and pictures:
    `image:` line unless you add a preview picture in
    `docs/assets/images/social/` (1200×630 PNG).
 3. Keep `<!-- more -->` after the opening paragraph. The build fails without it.
-4. Delete the `<figure class="ev-babel" …>` block, or replace it with your own
-   picture: `![Description](../../assets/writing/picture.jpg)`.
+4. Put the essay's picture in `docs/assets/writing/` (about 1280 px wide, JPG)
+   and change the path, description and caption in the `<figure class="ev-art">`
+   block. No picture? Delete the whole block. Keep the subtitle line
+   `{ .ev-subtitle }` or delete it.
 5. For an essay in Albanian keep the `{ .ev-langnote … data-page-lang="sq" }`
    line; for English, delete it.
 6. To hide a post while you work on it, add `draft: true` to the top block.
