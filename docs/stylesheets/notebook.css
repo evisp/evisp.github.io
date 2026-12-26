@@ -5240,9 +5240,10 @@ body {
 
 .md-typeset figure.ev-art img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  aspect-ratio: 1280 / 934;
+  max-height: 34rem;          /* tall paintings stay a sensible size */
   border-radius: var(--ev-r);
   box-shadow: 0 0 0 1px var(--ev-line);
 }
@@ -5264,6 +5265,8 @@ body {
 }
 
 .md-post--excerpt figure.ev-art img {
+  width: 100%;
+  max-height: none;
   aspect-ratio: 16 / 6;
   object-fit: cover;
   object-position: 50% 38%;
