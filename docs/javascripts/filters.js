@@ -143,3 +143,10 @@ document$.subscribe(function () {
   }, { threshold: 0.2 });
   items.forEach(function (el) { io.observe(el); });
 });
+
+// A post written in another language marks itself with data-page-lang="sq"
+// (on its language note); tell browsers and screen readers, then reset.
+document$.subscribe(function () {
+  const marker = document.querySelector(".md-content--post [data-page-lang]");
+  document.documentElement.lang = marker ? marker.dataset.pageLang : "en";
+});

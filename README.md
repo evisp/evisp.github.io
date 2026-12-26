@@ -23,3 +23,29 @@ Research videos and pictures:
 
 1. Put `name.jpg` (16:9 still) and `name.mp4` in `docs/assets/research/`.
 2. In `data/research.yml`, uncomment the `media:` lines under the question.
+
+## Writing an essay
+
+1. Copy `docs/writing/posts/kulla-jone-e-babelit.md` to a new file in the same
+   folder, e.g. `docs/writing/posts/my-new-essay.md`.
+2. Change the top block: `created` (publish date), `slug` (the web address,
+   plain letters only, no ë/ç), `categories` (Essays, Notes or Ancient
+   Algorithms), `description` (one sentence for link previews). Delete the
+   `image:` line unless you add a preview picture in
+   `docs/assets/images/social/` (1200×630 PNG).
+3. Keep `<!-- more -->` after the opening paragraph. The build fails without it.
+4. Delete the `<figure class="ev-babel" …>` block, or replace it with your own
+   picture: `![Description](../../assets/writing/picture.jpg)`.
+5. For an essay in Albanian keep the `{ .ev-langnote … data-page-lang="sq" }`
+   line; for English, delete it.
+6. To hide a post while you work on it, add `draft: true` to the top block.
+
+Essay elements (write the class on the line right after the paragraph):
+
+| You write | You get |
+|---|---|
+| `A line of yours.` then `{ .ev-pull }` | Pull quote, large serif, teal bar |
+| `A short line.` then `{ .ev-beat }` | Centred italic beat |
+| `> Someone else's words.[^1]` | Quotation with a large opening mark |
+| `***` | Section break (three dots) |
+| `[^1]` in the text, `[^1]: Source.` at the end | Footnote |

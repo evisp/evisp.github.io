@@ -17,6 +17,7 @@
   37. Research: dissertation, media, invitation
   38. Teaching: philosophy loop
   39. Home: credentials, audience bar, figures
+  40. Essays: pull quotes, beats, quotations, breaks
    ========================================================================== */
 
 /* 1. Fonts (self-hosted, SIL Open Font License) ---------------------------- */
@@ -5072,4 +5073,223 @@ body {
 .ev-bar:hover,
 .ev-bar:focus-visible {
   z-index: 5;
+}
+
+/* 40. Essays: pull quotes, beats, quotations, breaks, the tower -------------
+   How to write them in a post (see README, "Writing an essay"):
+     a paragraph, then { .ev-pull } on the next line  -> pull quote
+     a short line, then { .ev-beat } on the next line -> centred beat
+     > quoted text                                    -> quotation
+     ***                                              -> section break    */
+
+/* A small language note above the opening paragraph */
+.md-content--post .md-typeset > p.ev-langnote,
+.md-typeset .ev-langnote {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  max-width: 34em;
+  margin: -0.4rem 0 1.4rem;
+  font-family: var(--ev-sans);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--ev-muted);
+}
+
+.md-typeset .ev-langnote::before {
+  content: "SQ";
+  flex: none;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background-color: var(--ev-mint-soft);
+  box-shadow: inset 0 0 0 1px var(--ev-mint);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ev-teal-ink);
+}
+
+/* Essays share the manuscript look: serif title and a drop cap */
+.md-content--post:has(a[href*="category/essays"]) .md-typeset h1 {
+  font-family: var(--ev-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.md-content--post:has(a[href*="category/essays"]) .md-typeset h1 + p::first-letter,
+.md-content--post:has(a[href*="category/essays"]) .md-typeset .ev-langnote + p::first-letter {
+  float: left;
+  margin: 0.08em 0.14em 0 0;
+  padding: 0.12em 0.14em 0.02em;
+  border-radius: 6px;
+  background-color: var(--ev-mint-soft);
+  box-shadow: inset 0 0 0 1px var(--ev-mint);
+  font-family: var(--ev-serif);
+  font-size: 3.3em;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 0.8;
+  color: var(--ev-oxblood);
+}
+
+.md-content--post:has(a[href*="category/essays"]) .md-typeset .ev-langnote + p {
+  font-size: 1rem;
+}
+
+/* Pull quote: one of your own lines, set large */
+.md-content--post .md-typeset > p.ev-pull {
+  max-width: 26em;
+  margin: 2.2rem 0;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 3px solid var(--ev-teal-ink);
+  font-family: var(--ev-serif);
+  font-size: clamp(1.15rem, 1rem + 0.6vw, 1.45rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--ev-ink);
+}
+
+/* Beat: a short line on its own, centred in the text column */
+.md-content--post .md-typeset > p.ev-beat {
+  max-width: 34em;
+  margin: 2rem 0;
+  padding: 0 1.5rem;
+  text-align: center;
+  font-family: var(--ev-serif);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--ev-ink-2);
+}
+
+.md-content--post .md-typeset > p.ev-beat--end {
+  margin-top: 0;
+  font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  font-style: normal;
+  font-weight: 500;
+  color: var(--ev-ink);
+}
+
+/* Quotation: someone else's words */
+.md-content--post .md-typeset blockquote:not(.ev-bio) {
+  position: relative;
+  max-width: 30em;
+  margin: 1.8rem 0;
+  padding: 0.1rem 0 0.1rem 2.4rem;
+  border-left: 0;
+  font-family: var(--ev-serif);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--ev-ink-2);
+}
+
+.md-content--post .md-typeset blockquote:not(.ev-bio)::before {
+  content: "\201C";
+  position: absolute;
+  top: -0.35rem;
+  left: 0;
+  font-family: var(--ev-serif);
+  font-size: 3rem;
+  font-style: normal;
+  line-height: 1;
+  color: var(--ev-teal-ink);
+}
+
+.md-content--post .md-typeset blockquote:not(.ev-bio) p {
+  margin: 0;
+}
+
+/* Section break: three small dots instead of a rule */
+.md-content--post .md-typeset > hr {
+  width: 54px;
+  height: 6px;
+  margin: 2.6rem 0 2.6rem calc(min(100%, 31.28rem) / 2 - 27px);
+  border: 0;
+  background: radial-gradient(circle, var(--ev-teal-ink) 2.2px, transparent 2.7px) center / 18px 6px repeat-x;
+}
+
+/* The tower drawing */
+.md-typeset figure.ev-babel {
+  display: block;
+  width: 100%;
+  max-width: 34em;
+  margin: 1.8rem 0 2.2rem;
+  padding: 1rem 1rem 0.6rem;
+  border: 1px solid var(--ev-line);
+  border-radius: var(--ev-r);
+  background-color: var(--ev-sheet);
+  background-image:
+    linear-gradient(var(--ev-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ev-grid) 1px, transparent 1px);
+  background-size: 16px 16px;
+  font-size: 0.92rem;
+}
+
+.ev-babel__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ev-babel__l,
+.ev-babel__odd {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 4.6;
+}
+
+.ev-babel__l { stroke: color-mix(in srgb, var(--ev-ink) 30%, transparent); }
+.ev-babel__odd { stroke: var(--ev-teal-ink); stroke-width: 5; }
+.ev-babel__ledge { stroke: color-mix(in srgb, var(--ev-ink) 16%, transparent); stroke-width: 1.2; }
+.ev-babel__ground { stroke: color-mix(in srgb, var(--ev-ink) 28%, transparent); stroke-width: 1.4; }
+.ev-babel__open {
+  fill: none;
+  stroke: var(--ev-muted);
+  stroke-width: 1.2;
+  stroke-dasharray: 4 4;
+  opacity: 0.7;
+}
+
+/* It builds itself, line by line, when it scrolls into view */
+@media (prefers-reduced-motion: no-preference) {
+  .ev-babel[data-reveal] .ev-babel__l,
+  .ev-babel[data-reveal] .ev-babel__odd,
+  .ev-babel[data-reveal] .ev-babel__open {
+    opacity: 0;
+  }
+
+  .ev-babel[data-reveal].is-visible .ev-babel__l {
+    animation: ev-babel-in 0.5s ease-out forwards;
+    animation-delay: calc(var(--i) * 0.09s);
+  }
+
+  .ev-babel[data-reveal].is-visible .ev-babel__odd {
+    animation: ev-babel-in 0.7s ease-out forwards;
+    animation-delay: 1.8s;
+  }
+
+  .ev-babel[data-reveal].is-visible .ev-babel__open {
+    animation: ev-babel-open 0.6s ease-out forwards;
+    animation-delay: 1.45s;
+  }
+}
+
+@keyframes ev-babel-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes ev-babel-open {
+  to { opacity: 0.7; }
+}
+
+.md-content--post .md-typeset .footnote {
+  font-size: 0.7rem;
+}
+
+.md-post--excerpt .md-post__content > p.ev-langnote {
+  margin: 0.2rem 0 0.7rem;
+  font-size: 0.7rem;
 }
